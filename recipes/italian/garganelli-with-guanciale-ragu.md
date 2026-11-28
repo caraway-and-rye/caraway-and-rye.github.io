@@ -45,18 +45,18 @@ A rich, Roman-leaning pasta built on rendered guanciale and pork shoulder, finis
 
 ## 2. Guanciale Ragù
 
-| Ingredient | Base | Scaled to 1kg pork |
-|---|---|---|
-| Guanciale, ground | 300 g | 1 kg |
-| Yellow onion, minced | 50 g | 165 g |
-| Celery, minced | 50 g | 165 g |
-| Carrot, minced | 50 g | 165 g |
-| Tomato paste | 30 g | 100 g |
-| White wine | 75 ml | 250 ml |
-| Pork shoulder, ground | 300 g | 1 kg |
-| Low-sodium chicken stock | 200 g | 665 g |
-| Sea salt | to taste | to taste |
-| Ground black pepper | to taste | to taste |
+| Ingredient | Base | Scaled to 1kg pork | Scaled to 2.5kg pork |
+|---|---|---|---|
+| Guanciale, ground | 300 g | 1 kg | 2.5 kg |
+| Yellow onion, minced | 50 g | 165 g | 415 g |
+| Celery, minced | 50 g | 165 g | 415 g |
+| Carrot, minced | 50 g | 165 g | 415 g |
+| Tomato paste | 30 g | 100 g | 250 g |
+| White wine | 75 ml | 250 ml | 625 ml |
+| Pork shoulder, ground | 300 g | 1 kg | 2.5 kg |
+| Low-sodium chicken stock | 200 g | 665 g | 1.665 kg |
+| Sea salt | to taste | to taste | to taste |
+| Ground black pepper | to taste | to taste | to taste |
 
 **Method**
 
