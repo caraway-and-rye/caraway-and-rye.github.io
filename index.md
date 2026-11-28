@@ -91,6 +91,32 @@ See also the [food log](recipes/food-journal-2022) of what we had for the main m
 
 [Wood Ear Mushroom Salad](recipes/asian/wood-ear-mushroom-salad)
 
+##### Hakkasan
+
+[Stir-fry black pepper beef](recipes/asian/hakkasan-black-pepper-beef)
+
+[Rib-eye black pepper beef (Dubai)](recipes/asian/hakkasan-rib-eye-black-pepper-beef)
+
+[Roasted cod with champagne and honey](recipes/asian/hakkasan-cod-champagne-honey)
+
+[Truffle roasted duck](recipes/asian/hakkasan-truffle-roasted-duck)
+
+[Roasted mango duck (Dubai)](recipes/asian/hakkasan-roasted-mango-duck)
+
+[Jasmine tea-smoked pork ribs](recipes/asian/hakkasan-jasmine-tea-smoked-ribs)
+
+[Crispy duck salad](recipes/asian/hakkasan-crispy-duck-salad)
+
+[Crispy duck salad (Abu Dhabi)](recipes/asian/hakkasan-crispy-duck-salad-abu-dhabi)
+
+[Prosperity salad (yu sheng)](recipes/asian/hakkasan-prosperity-salad)
+
+[Har gau](recipes/asian/hakkasan-har-gau)
+
+[Classic dim sum](recipes/asian/hakkasan-classic-dim-sum)
+
+[Hakka steamed dim sum platter (Abu Dhabi)](recipes/asian/hakkasan-hakka-dim-sum-platter)
+
 ****
 
 ## Greek, Middle Eastern and North African
