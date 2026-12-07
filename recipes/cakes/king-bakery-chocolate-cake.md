@@ -38,21 +38,15 @@ Liquids are given by volume, as in the original — see Notes on why they haven'
 
 ### Frosting — Stage 1: mix slowly, then whip 3 minutes
 
-| Ingredient                | Full  | Half  | Quarter |
-| ------------------------- | ----- | ----- | ------- |
-| Butter                    | 298g  | 149g  | 74.4g   |
-| Sweetex                   | 454g  | 227g  | 113g    |
-| Confectioners' Sugar (cane) | 992g  | 496g  | 248g    |
+**The Quarter column is the source of truth for the frosting.** Half and Full are scaled exactly from it (×2 and ×4). The card's two fat-and-sugar additions are combined into one here.
 
-### Frosting — Stage 2: work in slowly, then mix on high
+| Ingredient                  | Full  | Half | Quarter |
+| --------------------------- | ----- | ---- | ------- |
+| Butter                      | 520g  | 260g | 130g    |
+| Sweetex                     | 680g  | 340g | 170g    |
+| Confectioners' Sugar (cane) | 1900g | 950g | 475g    |
 
-| Ingredient           | Full | Half | Quarter |
-| -------------------- | ---- | ---- | ------- |
-| Confectioners' Sugar | 907g | 454g | 227g    |
-| Sweetex              | 227g | 113g | 56.7g   |
-| Butter               | 227g | 113g | 56.7g   |
-
-### Frosting — Stage 3: add VERY slowly, then whip on high 15 minutes
+### Frosting — Stage 2: add VERY slowly, then whip on high 15 minutes
 
 | Ingredient | Full  | Half | Quarter |
 | ---------- | ----- | ---- | ------- |
@@ -60,19 +54,19 @@ Liquids are given by volume, as in the original — see Notes on why they haven'
 
 ### Frosting variant — 50/50 butter & Sweetex
 
-For a more dairy-forward frosting. As written the fat runs 43.5 / 56.5 butter to Sweetex; stage 2 is already even, so only stage 1 changes:
+For a more dairy-forward frosting. As written the fat runs about 43 / 57 butter to Sweetex; only stage 1 changes:
 
 | Stage 1 | Full | Half | Quarter |
 | ------- | ---- | ---- | ------- |
-| Butter  | 376g | 188g | 93.9g   |
-| Sweetex | 376g | 188g | 93.9g   |
+| Butter  | 600g | 300g | 150g    |
+| Sweetex | 600g | 300g | 150g    |
 
-Stages 2 and 3 are unchanged.
+Sugar and stage 2 are unchanged.
 
-- Butter is ~16% water, so hold back roughly 10% of the stage 3 milk and add the rest to feel.
+- Butter is ~16% water, so hold back roughly 10% of the stage 2 milk and add the rest to feel.
 - Keep everything at cool room temperature. The extra butter makes the 15-minute whip more likely to go greasy rather than fluffy in a warm room.
 - Expect slightly less heat tolerance — butter softens around 30 °C where Sweetex stays plastic well above it. Fine for same-day service; less forgiving in a lit display case or on a warm day.
-- If it still reads as not quite real, push to 60/40 or 70/30 before doing anything else. 50/50 is only a ~6.5 point shift and is a deliberately conservative first step.
+- If it still reads as not quite real, push to 60/40 or 70/30 before doing anything else. 50/50 is only a ~7 point shift and is a deliberately conservative first step.
 
 ## How to Make
 
@@ -84,7 +78,7 @@ Add the second portion of hot water **very slowly**, along with the whole milk. 
 
 Scale into greased and lined pans and bake at **180 °C** (original: 360 °F ≈ 182 °C) until a toothpick comes out clean.
 
-**Frosting.** Mix the butter, Sweetex and confectioners' sugar together slowly, then whip 3 minutes. Slowly work in the second addition of confectioners' sugar, Sweetex and butter, then mix on high. Add the milk **very slowly**. Whip on high for 15 minutes.
+**Frosting.** Beat the butter and Sweetex together briefly, then add the confectioners' sugar on low and mix slowly until combined. Whip 3 minutes. Add the milk **very slowly**, with the mixer running. Whip on high for 15 minutes.
 
 ## Makes
 
@@ -106,7 +100,7 @@ Quarter-sheet cakes, per the original card:
   | --- | --- | --- | --- |
   | Batter Sweetex | ¾ qt | 7¼ oz → 206g | 202g |
   | Batter Sweetex | ½ qt | 5 oz → 142g | 135g |
-  | Frosting sugar, stage 1 | Quarter | 9 oz → 255g | 248g |
+  | Frosting sugar (both additions) | Quarter | 9 oz + 8 oz → 482g | 475g |
   | Frosting milk | Half | ⅓ cup → 79mL | 89mL |
   | Frosting milk | Quarter | ⅕ cup → 47mL | 44mL |
 - **Liquids are volume, not weight.** Eggs, water and milk were specified in quarts on the original, so they are given in millilitres — an exact conversion. Converting them to grams would require assuming a density and would introduce error into a recipe that has none. If you want to weigh them: water 1 mL ≈ 1 g, whole milk ≈ 1.03 g/mL, whole egg ≈ 1.03 g/mL.
