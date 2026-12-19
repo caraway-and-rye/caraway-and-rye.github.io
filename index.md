@@ -22,6 +22,8 @@ See also the [food log](recipes/food-journal-2022) of what we had for the main m
 
 [Chicken & leek pie](recipes/european/chicken-leek-pie)
 
+[Shepherd's pie for two](recipes/european/shepherds-pie)
+
 [Chicken with sauce](recipes/european/chicken-sauce)
 
 [Swedish meatballs](recipes/european/swedish-meatballs)
