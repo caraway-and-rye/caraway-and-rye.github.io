@@ -4,21 +4,18 @@ Spiced milky tea, made from scratch. Makes 2 mugs.
 
 
 ### Spices:
-* green cardamom, 10-12 pods
-* cinnamon, 1 stick
-* fresh ginger, 6-8 slices (or 1 tsp ground)
-* cloves, 6-8
-* black peppercorns, 8-10
-
-### Optional spices:
-* star anise, 2
-* nutmeg, 2 pinches
-* fennel seeds, ½ tsp
+* 12 green cardamom pods, crushed
+* 1 cinnamon stick
+* 8 slices fresh ginger
+* 8 cloves
+* 10 black peppercorns
+* 2 star anise
+* ½ tsp fennel seeds
 
 ### Other ingredients:
 * 300ml water
 * 2 black tea bags (ordinary breakfast tea is fine)
-* 2-3 tsp sugar or honey
+* 3 tsp sugar or honey
 * 300ml milk
 
 
