@@ -56,6 +56,8 @@ See also the [food log](recipes/food-journal-2022) of what we had for the main m
 
 ## Indian
 
+[Chai Tea Latte](recipes/indian/chai-tea-latte)
+
 ##### Meat
 
 [Chicken curry](recipes/indian/chicken-curry)
